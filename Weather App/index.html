@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App | Internship Project</title>
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="weather-card">
+
+      <h1>Weather Application</h1>
+      <br>
+      <br>
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name..." />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="weather-info" id="weatherInfo">
+        <h2 id="cityName"></h2>
+        <p id="date"></p>
+
+        <div class="temperature">
+          <h1 id="temp"></h1>
+          <span id="icon"></span>
+        </div>
+
+        <p id="condition"></p>
+
+        <div class="details">
+          <div>
+            <p>Humidity</p>
+            <h3 id="humidity"></h3>
+          </div>
+          <div>
+            <p>Wind Speed</p>
+            <h3 id="wind"></h3>
+          </div>
+        </div>
+      </div>
+
+      <p class="error" id="errorMessage"></p>
+
+    </div>
+  </div>
+
+  <script src="weather.js"></script>
+</body>
+</html>
